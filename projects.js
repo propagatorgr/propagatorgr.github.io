@@ -82,6 +82,10 @@ const projects = [
     repo: "EuropeGame"
   },
   {
+    title: "Οι θάλασσες της Ευρώπης",
+    repo: "EuropeSeas"
+  },
+  {
     title: "Τα σημαντικότερα ποτάμια της Ευρώπης",
     repo: "EuropeRivers"
   },
